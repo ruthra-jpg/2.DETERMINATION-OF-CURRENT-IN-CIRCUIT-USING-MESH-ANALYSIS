@@ -21,6 +21,13 @@
 *Multi-source DC circuits may be analyzed using a mesh current technique. The process involves identifying minimum number of small loops such that every component exists in at least one loop. KVL is then applied to each loop. The loop currents are referred to as mesh currents as each current interlocks or meshes with the surrounding loop currents. As a result there will be a set of simultaneous equations created, an unknown mesh current for each loop. Once the mesh currents are determined, various branch currents and component voltages may be derived*
 
 **CIRCUIT DIAGRAM:**
+![WhatsApp Image 2025-10-24 at 13 11 51_4e227fc7](https://github.com/user-attachments/assets/567831be-e136-4341-85bd-c95982bd4173)
+
+TABULAR COLUMN :
+![WhatsApp Image 2025-10-24 at 13 11 52_a3726975](https://github.com/user-attachments/assets/e27edf6b-d118-42b6-b9ad-b319f01433ba)
+
+CALCULATIONS:
+![WhatsApp Image 2025-10-24 at 13 11 52_e4e8bd8b](https://github.com/user-attachments/assets/a738d132-b577-44d2-bae1-6c7ecc08e2a0)
 
 **PROCEDURE:** 
 
